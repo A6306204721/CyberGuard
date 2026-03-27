@@ -1,65 +1,128 @@
-import Image from "next/image";
+import React from 'react'
+import Image from 'next/image';
+import Typewriter from '@/components/Typewriter';
 
-export default function Home() {
+
+const page = () => {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <>
+         <div className="relative h-screen w-full overflow-hidden">
+
+{/* Background Video */}
+<video
+  autoPlay
+  loop
+  muted
+  playsInline
+  className="absolute top-0 left-0 w-full h-full object-cover"
+>
+  <source src="/video2.mp4" type="video/mp4" />
+</video>
+
+
+
+{/* Text Content */}
+<div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-4">
+<img src="face.gif" alt="Description of the animated image" width={100} height={200} className='rounded-full aspect-square object-cover h-100 w-100'></img>
+ 
+<div className="text-7xl font-bold font-mono text-green-950">
+  
+  <Typewriter text="Welcome To Cyberguard..." speed={200} />
+  </div>
+  <div>
+  <h1 className='text-2xl font-mono'>An Ai powered cybersecurity assistent , </h1>
+  <h1 className='text-2xl font-mono'>To start click on terminal icon</h1>
+</div>
+<a href='/terminal'><img src="terminal2.png" alt="Description of the animated image" width={50} height={50} className='rounded-full aspect-square object-cover h-30 w-30'></img></a>
+</div>
+
+</div>
+<div className="relative h-screen w-full overflow-hidden">
+
+{/* Background Video */}
+<video
+  autoPlay
+  loop
+  muted
+  playsInline
+  className="absolute top-0 left-0 w-full h-full object-cover"
+>
+  <source src="/video2.mp4" type="video/mp4" />
+</video>
+
+
+
+{/* Text Content */}
+<div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-4">
+
+    
+  
+  <div className='relative h-90 w-220 top-40 justify-items-center right-120'>
+  <img src="cyber.png" alt="Description of the animated image" width={100} height={200} className='h-full w-150 relative left-25'></img>
+  </div>
+  <div className="mt-4 relative bottom-30 left-80 text-2xl w-180 h-90 ">
+  <h1 className="text-5xl relative bottom-70 font-mono left-20 font-bold">About CyberGuard</h1>
+    <h2 className='relative font-mono bottom-50'>CyberGuard is an AI-powered cybersecurity assistant designed to 
+    protect users from modern digital threats such ass phishing emails, malicious links, and 
+    network intrusions. In today’s fast-evolving digital world, cyberattacks are becoming more 
+    sophisticated, and traditional security methods are no longer enough. CyberGuard aims to 
+    bridge this gap by combining artificial intelligence with real-time threat detection.
+    </h2>
+    
+    <h2 className=' relative font-mono bottom-30'>
+    Our platform is built to simplify cybersecurity for everyone — from beginners to professionals.
+     Whether you are checking a suspicious email or monitoring potential threats, CyberGuard provides
+      intelligent, fast, and reliable solutions.
+      </h2>
     </div>
-  );
+    
+    
+</div>
+
+</div>
+<div className="relative h-screen w-full overflow-hidden">
+
+{/* Background Video */}
+<video
+  autoPlay
+  loop
+  muted
+  playsInline
+  className="absolute top-0 left-0 w-full h-full object-cover"
+>
+  <source src="/video2.mp4" type="video/mp4" />
+</video>
+
+
+
+{/* Text Content */}
+<div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-4">
+
+    
+<h1 className="text-5xl relative bottom-60 font-mono font-bold">Features of CyberGuard</h1>
+  <div className='flex  w-screen h-80 relative bottom-25'>
+    <div className='relative left-40'>
+  <img src="malicious.png" alt="Description of the animated image" width={100} height={200} className='rounded-full aspect-square object-cover h-60 w-60'></img>
+  <p className='font-mono'>Malicious
+    File Scanner
+  </p>
+
+  </div>
+  <div className='relative left-80'>
+  <a href='/terminal'><img src="phishing.png" alt="Description of the animated image" width={100} height={200} className='rounded-full aspect-square object-cover h-60 w-60'></img></a>
+  <p className='font-mono'>Check Phishing Email</p>
+  </div>
+  <div className='relative left-120'>
+  <a href='/terminal'><img src="network.png" alt="Description of the animated image" width={100} height={200} className='rounded-full aspect-square object-cover h-55 w-55'></img></a>
+  <p className='font-mono'>Network Intrusion Detection</p>
+  </div>
+  </div>
+
+</div>
+
+</div>
+    </>
+  )
 }
+
+export default page
